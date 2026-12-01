@@ -15,6 +15,7 @@ I've started learning Data Structures and Algorithms in C++.
 | [0069-sqrtx](https://github.com/nawnitk2006/Leetcode-solutions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/nawnitk2006/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/nawnitk2006/Leetcode-solutions/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/nawnitk2006/Leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/nawnitk2006/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/nawnitk2006/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nawnitk2006/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
